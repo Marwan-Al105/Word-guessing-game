@@ -1,0 +1,20 @@
+﻿  code.cpp
+C:\Users\lym93\OneDrive\MyPlanet\جاهز للنقل\Word gussing game\code\code\clsString.h(69,19): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'code.cpp')
+  
+C:\Users\lym93\OneDrive\MyPlanet\جاهز للنقل\Word gussing game\code\code\clsString.h(221,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'code.cpp')
+  
+C:\Users\lym93\OneDrive\MyPlanet\جاهز للنقل\Word gussing game\code\code\clsString.h(286,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'code.cpp')
+  
+C:\Users\lym93\OneDrive\MyPlanet\جاهز للنقل\Word gussing game\code\code\clsString.h(339,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'code.cpp')
+  
+C:\Users\lym93\OneDrive\MyPlanet\جاهز للنقل\Word gussing game\code\code\clsString.h(353,9): warning C4101: 'pos': unreferenced local variable
+  (compiling source file 'code.cpp')
+  
+C:\Users\lym93\OneDrive\MyPlanet\جاهز للنقل\Word gussing game\code\code\clsString.h(514,23): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'code.cpp')
+  
+  code.vcxproj -> C:\Users\lym93\OneDrive\MyPlanet\جاهز للنقل\Word gussing game\code\x64\Debug\code.exe
