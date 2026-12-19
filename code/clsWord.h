@@ -18,7 +18,7 @@ class clsWord
 
 		clsUtil::Srand();
 
-		vector <string> vWords = { "MARWAN", "WATER", "PROGRAMMING", "NOOH", "COFFE", "FOOD", "EGYPT", "HIGH SCHOOL", "DREAM", "TEST", "DAY", "DATE", "PERIOD", "WATER", "CAFE", "YES", "NO", "SA", "WELCOME", "HELLO", "YESTERDAY", "YEAR", "WHY", "WHAT", "CAR", "LOVE" };
+		vector <string> vWords = { "MARWAN", "WATER", "PROGRAMMING", "NOOH", "COFFE", "FOOD", "EGYPT", "HIGH SCHOOL", "DREAM", "TEST", "DAY", "DATE", "PERIOD", "WATER", "CAFE", "YES", "NO", "SA", "WELCOME", "HELLO", "YESTERDAY", "YEAR", "WHY", "WHAT", "CAR", "LOVE", "GIT", "GITHUB", "SUNDAY", "MONDAY", "TEST", "SCHOOL", "UPDATE", "SUNSIT", "YEAH", "FINAL", "OKAY", "ARABIC", "ENGLISH" };
 		short VectorLenght = clsUtil::GetVectorLenght<string>(vWords);
 
 		return vWords[clsUtil::RandomNumber(0, (VectorLenght - 1))];
